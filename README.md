@@ -161,12 +161,3 @@ Stack de observabilidade aberta e componível da Grafana [observability stack](h
 
 Esta é uma tentativa de desmistificar os diferentes componentes da [Stack LGTM+](https://github.com/grafana/helm-charts/tree/main/charts). Implantar a stack completa pode parecer esmagador; dividi-la em peças menores e componíveis ajudará, esperançosamente, a entender melhor cada serviço e sua configuração.
 
-## Fonte
-
-Nossa fonte mais recente e excelente de **grafana-loki-on-k8s* pode ser encontrada no [GitHub](https://github.com/saidsef/grafana-loki-on-k8s/fork). Faça um fork!
-
-## Contribuindo
-
-Nós :heart: adoraríamos que você contribuísse fazendo um [pull request](https://github.com/saidsef/grafana-loki-on-k8s/pulls).
-
-Por favor, leia o [Guia de Contribuição](./CONTRIBUTING.md) oficial para mais informações sobre como você pode contribuir.
